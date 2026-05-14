@@ -1,0 +1,11 @@
+# Конфигурация для сбора кастомных метрик
+metrics:
+  - name: triton_resnet50_total_time_us
+    type: COUNTER
+    description: "Total processing time of inference requests in microseconds"
+    unit: microseconds
+    
+  - name: triton_resnet50_active_requests
+    type: GAUGE
+    description: "Current number of active inference requests"
+    unit: requests
